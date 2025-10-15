@@ -1,0 +1,30 @@
+# Binary executable in root directory ONLY
+/tdo
+
+# Other binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+*.out
+
+# Dependencies
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+
+# Build
+dist/
+
+# Local data directory
+/.tdo/
